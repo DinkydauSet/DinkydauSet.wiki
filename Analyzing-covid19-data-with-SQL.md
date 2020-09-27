@@ -137,7 +137,7 @@ Having the literal query text in the code like that is error prone and harder to
 
 ### Analyzing the data
 
-Now the data can be analyzed by writing and executing queries in HeidiSQL, using the power of SQL. For example:
+Now the data can be analyzed by writing and executing queries in HeidiSQL. For example:
 
 ```sql
 with q as (
@@ -168,3 +168,10 @@ order by
 for the mortality per age group.
 
 ![image](https://user-images.githubusercontent.com/29734312/94371500-43d6ba00-00f7-11eb-9cfc-62463482b0de.png)
+
+### Why I chose this way of working
+
+- Many other data sources can be converted to pandas dataframes and inserted into the database in a similar way.
+- The creation of the database is repeatable.
+- I like SQL because it's a powerful language designed for creating tables.
+- Having all the data in the database means having access to all of that data at once while using SQL.

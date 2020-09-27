@@ -30,7 +30,7 @@ After that you can test if everything works by starting python with the command 
 
 #### HeidiSQL
 
-Installation if straightforward.
+Installation is straightforward.
 
 ### Connecting to the database
 

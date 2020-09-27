@@ -1,6 +1,6 @@
 RIVM is a governmental health organisation in the Netherlands that publishes data here: https://data.rivm.nl/covid-19/. I show how the data can be inserted in a database for analysis.
 
-Tools used: PostgreSQL, HeidiSQL and the Anaconda Python distribution including pandas and sqlalchemy. Maybe it's overkill for what I want to do but these are the tools that I know how to use.
+Tools used: PostgreSQL (the database system), HeidiSQL (a postgresql client application) and the Anaconda Python distribution including pandas and sqlalchemy (to extract data from sources and insert it into the database).
 
 ### Installation
 
@@ -88,7 +88,7 @@ You can also use the GUI: first click the postgres database with its elephant ic
 
 #### Second: the details
 
-The simple procedure above doesn't set the right datatypes and the column names contain uppercase characters. The uppercase characters require you to use quotes around the names when writing queries, and the wrong datatypes make it harder to perform calculations. Unfortunately the solution is specific to this particular JSON file. All data sources have their own weird problems. If the column names contained spaces, for example, those would have to be replaced too.
+The simple procedure above doesn't set the right datatypes and the column names contain uppercase characters. The uppercase characters require you to use quotes around the names when writing queries, and the wrong datatypes make it harder to perform calculations. Unfortunately the solution is specific to this particular JSON file. All data sources have their own weird problems. If the column names contained spaces, for example, those would have had to be replaced too.
 
 To convert the column names to lowercase, this can be done in python before insertion into the database happens:
 
@@ -96,7 +96,7 @@ To convert the column names to lowercase, this can be done in python before inse
 df.columns = [col.lower() for col in df.columns]
 ```
 
-and this is a query to set the datatypes.
+and this is a query to set the datatypes:
 
 ```sql
 alter table data.casus_landelijk
@@ -133,14 +133,14 @@ engine.execute(
 )
 ```
 
-Having the literal query text in the code like that is error prone and harder to read without colors so you can also store it in a file, then let Python read the file to obtain the query, if you want.
+Having the literal query text in the code like that is error prone and harder to read so you can also store it in a file, then let Python read the file to obtain the query, if you want.
 
 ### Analyzing the data
 
 Now the data can be analyzed by writing and executing queries in HeidiSQL, using the power of SQL. For example:
 
 ```sql
-with q as(
+with q as (
 	select
 		c.agegroup
 		,sum(

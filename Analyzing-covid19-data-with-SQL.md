@@ -82,7 +82,7 @@ This is what it looks like in Spyder:
 
 After executing that you can check if you can see the data in HeidiSQL by executing the query `select * from data.casus_landelijk`.
 
-You can also use the GUI: first click the postgres database with its elephant icon on the left and press f5 to refresh the objects and schemas shown by HeiSQL. Open the data schema, click the table called casus_landelijk and click the data tab. Then you see this:
+You can also use the GUI: first click the postgres database with its elephant icon on the left and press f5 to refresh the objects and schemas shown by HeidiSQL. Open the data schema, click the table called casus_landelijk and click the data tab. Then you see this:
 
 ![image](https://user-images.githubusercontent.com/29734312/94371017-9a41f980-00f3-11eb-882b-e5c2704c8504.png)
 

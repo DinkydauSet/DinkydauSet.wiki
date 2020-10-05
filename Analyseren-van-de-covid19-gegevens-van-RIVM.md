@@ -4,7 +4,7 @@ Laten we berekeningen doen.
 
 ### Sterftepercentage
 
-Sinds ergens begin juni is RIVM overgestapt van dianose op basis van symptomen naar diagnose op basis van PCR-tests. Het is me niet duidelijk wanneer dat precies gebeurd is. Daarom ga ik voor de zekerheid uit van 14 juni.
+Sinds ergens begin juni is RIVM overgestapt van dianose op basis van symptomen naar diagnose op basis van PCR-tests. Het is me niet duidelijk wanneer dat precies gebeurd is. Daarom ga ik voor de zekerheid uit van 14 juni. (Moest zijn 12 juni, zie: https://youtu.be/pngCG-8hEII?t=136 .)
 
 Dit laat zien wat het verschil is in stertepercentage vòòr en ná 14 juni 2020:
 
